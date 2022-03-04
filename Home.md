@@ -1,4 +1,4 @@
-#Welcome to the red-flags-v2 wiki!
+Welcome to the red-flags-v2 wiki!
 
 I have literally no clue what this is, but I guess I will be using this to document the creation of red flags v2.
 
